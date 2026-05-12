@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vscode/
+
+backend/target/
+backend/data/
+
+*.log
+.env
+.DS_Store
